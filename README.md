@@ -53,3 +53,13 @@ MIT License
 1.0.0
 
 Keeping the spirit of 1980s home computing alive.
+
+## Screenshots
+
+### Ice Cream
+
+![Ice Cream](screenshots/icecream.png)
+
+### Vanilla Pudding
+
+![Pudding](screenshots/pudding.png)
